@@ -1,0 +1,8 @@
+ENG Hello World
+LAT Salve, Mundus
+RUS Привет, мир
+FRA Bonjour le monde
+GER Hallo Welt
+TUR Selam Dünya
+CHN 哈囉，世界
+JAP こんにちは世界
