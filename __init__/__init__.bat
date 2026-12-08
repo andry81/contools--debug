@@ -48,11 +48,6 @@ if exist "%CONTOOLS_DEBUG_PROJECT_EXTERNALS_ROOT%/contools/__init__/__init__.bat
   call "%%CONTOOLS_DEBUG_PROJECT_EXTERNALS_ROOT%%/contools/__init__/__init__.bat" -no_load_user_config || exit /b
 )
 
-call "%%CONTOOLS_ROOT%%/std/get_windows_version.bat" || exit /b
-
-rem Windows XP is minimal
-call "%%CONTOOLS_ROOT%%/std/check_windows_version.bat" 5 1 || exit /b
-
 if %NO_GEN%0 EQU 0 (
   call "%%CONTOOLS_BUILD_TOOLS_ROOT%%/mkdir_if_notexist.bat" "%%CONTOOLS_DEBUG_PROJECT_OUTPUT_CONFIG_ROOT%%" || exit /b
 )
